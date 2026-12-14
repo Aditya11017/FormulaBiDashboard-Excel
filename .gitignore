@@ -1,0 +1,10 @@
+# FormulaBI GitClass Security Shield — Never commit secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+node_modules/
+__pycache__/
+.DS_Store
